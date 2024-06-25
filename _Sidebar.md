@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/Dspazio/Armoury/wiki)
 * [Technical Overview](https://github.com/Dspazio/Armoury/wiki/Technical-Overview)
 * Weapon Inspector
 * Weapon meshes
