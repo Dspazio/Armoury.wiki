@@ -8,5 +8,16 @@ Also, using MLS can add some overhead in the shader complexity. Look at this ima
 
 <img src="https://github.com/Dspazio/Armoury/blob/main/Shader_Complexity.jpg" width=500 height=240>
 
-As you can see, some areas start to look in the GPU hungry area. This is the maximun quality you can get
+As you can see, some areas start to look in the GPU hungry area. This is the maximun quality you can get. This level of quality should be used sparsely. An example would be the player's weapon in a FPS. 
+
+
+
+If you "bake" (or convert in static actor, then simplify the materials) the weapon, you get this:
+
+<img src="https://github.com/Dspazio/Armoury/blob/main/Shader_Complexity_2.jpg" width=500 height=240>
+
+This model should be used as static assets, decoratives or simply the weapon holded by other characters.
+
+I've not mentioned polycount yet. But dont worry about it. A fully equipped weapon should be in the 20k tris ballpark.
+
 
