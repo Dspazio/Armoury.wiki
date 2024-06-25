@@ -15,7 +15,7 @@ Key points:
 * Material and mesh libraries grow with each update
 * Updates are free, forever!
 
-![](https://raw.githubusercontent.com/Dspazio/Armoury/main/Home02.jpg)
+![](https://raw.githubusercontent.com/Dspazio/Armoury/main/Home02.jpg =500x500)
 
 
 
