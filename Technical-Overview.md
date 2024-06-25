@@ -11,6 +11,10 @@ Also, using MLS can add some overhead in the shader complexity. Look at this ima
 As you can see, some areas start to look in the GPU hungry area. This is the maximun quality you can get. This level of quality should be used sparsely. An example would be the player's weapon in a FPS. 
 
 
+<img src="https://github.com/Dspazio/Armoury/blob/main/hold.jpg" width=1024 height=1024>
+<img src="https://github.com/Dspazio/Armoury/blob/main/aim.jpg" width=1024 height=1024>
+
+
 
 If you "bake" (or convert in static actor, then simplify the materials) the weapon, you get this:
 
