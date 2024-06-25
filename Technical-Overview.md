@@ -1,6 +1,6 @@
 One of the best features in Armoury relies in its simplicity. One could say that its a _"pack of meshes and materials that conforms a sci-fi weapon"_ and would be esentially well headed. But if you're willing to scratch in its surface, you'll find some creative ways to customize your experience. 
 
-Being a beginer shouldn't be a problem to take advantage of this product, but first, lets discuss some technical requirements to set a solid ground and help you understand what Armoury is and what not.
+Being a beginer shouldn't be a problem to take advantage of Armoury, but first, lets discuss some technical requirements to set a solid ground and help you understand what Armoury is and what not.
 
 Since the project relies (in part) on UE material layer system (MLS), you can expect that the management of these materials included are slightly more complex than a simple PBR shader. Of course you can just use the provided materials without going deeper, but you'll find that investing some time knowing how the system works will be rewarding in the long run.
 
@@ -14,14 +14,17 @@ As you can see, some areas start to look in the GPU hungry area. This is the max
 <img src="https://github.com/Dspazio/Armoury/blob/main/hold.jpg" width=1024 height=1024>
 <img src="https://github.com/Dspazio/Armoury/blob/main/aim.jpg" width=1024 height=1024>
 
-
-
 If you "bake" (or convert in static actor, then simplify the materials) the weapon, you get this:
 
 <img src="https://github.com/Dspazio/Armoury/blob/main/Shader_Complexity_2.jpg" width=500 height=240>
 
 This model should be used as static assets, decoratives or simply the weapon holded by other characters.
 
+There's a lot of strategies you can implement for reduce shader complexity and memory footprint and maintain an outstanding visual quality. We will discuss this further in the MLS section. Suffice to say that you can adapt the quality level to your performance requirements without much hassle, but keep in mind that Armoury put visuals FIRST, and you'll need some requirements to work efficiently. Also you can expect that the updates can bring performance tweaks.
+
 I've not mentioned polycount yet. But dont worry about it. A fully equipped weapon should be in the 20k tris ballpark.
+
+In summary: **the minimun GPU that you should have to enjoy Armoury is any Nvidia or AMD GPU with 6 GBs of ram or more (like rtx 3060 or similar).** 
+It will work on other cards but the performance will be lower and honestly I cann't foresee any game developer using lower specs to craft a sci-fi themed project in unreal engine 5.3 aiming at AA/AAA visual quality.
 
 
