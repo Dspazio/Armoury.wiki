@@ -6,5 +6,7 @@ Since the project relies (in part) on UE material layer system (MLS), you can ex
 
 Also, using MLS can add some overhead in the shader complexity. Look at this image:
 
+<img src="https://github.com/Dspazio/Armoury/blob/main/Shader_Complexity.jpg" width=500 height=240>
 
+As you can see, some areas start to look in the GPU hungry area. This is the maximun quality you can get
 
