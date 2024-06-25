@@ -4,13 +4,13 @@ Being a beginer shouldn't be a problem to take advantage of Armoury, but first, 
 
 Since the project relies (in part) on UE material layer system (MLS), you can expect that the management of these materials included are slightly more complex than a simple PBR shader. Of course you can just use the provided materials without going deeper, but you'll find that investing some time knowing how the system works will be rewarding in the long run.
 
-Also, using MLS can add some overhead in the shader complexity. Look at these images:
+Also, using MLS can add some overhead in the shader complexity. Look at these images
 
 <img src="https://github.com/Dspazio/Armoury/blob/main/hold.jpg" width=1024 height=1024>
 <img src="https://github.com/Dspazio/Armoury/blob/main/aim.jpg" width=1024 height=1024>
 
 This level of quality should be used sparsely. An example would be the player's weapon in a FPS. 
-This is another randomly generated weapon at high quality level:
+This is another randomly generated weapon at high quality level
 <img src="https://github.com/Dspazio/Armoury/blob/main/Shader_Complexity.jpg" width=500 height=240>
 As you can see, some areas start to look in the GPU hungry area. 
 If you "bake" the weapon (convert in static actor, then simplify the materials) , you get this:
