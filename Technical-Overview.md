@@ -5,17 +5,25 @@ Being a beginer shouldn't be a problem to take advantage of Armoury, but first, 
 Since the project relies (in part) on UE material layer system (MLS), you can expect that the management of these materials included are slightly more complex than a simple PBR shader. Of course you can just use the provided materials without going deeper, but you'll find that investing some time knowing how the system works will be rewarding in the long run.
 
 Also, using MLS can add some overhead in the shader complexity. Look at these images
+***
+<img src="https://github.com/Dspazio/Armoury/blob/main/hold.jpg" width=512 height=512>
+<img src="https://github.com/Dspazio/Armoury/blob/main/aim.jpg" width=512 height=512>
 
-<img src="https://github.com/Dspazio/Armoury/blob/main/hold.jpg" width=1024 height=1024>
-<img src="https://github.com/Dspazio/Armoury/blob/main/aim.jpg" width=1024 height=1024>
+***
 
 This level of quality should be used sparsely. An example would be the player's weapon in a FPS. 
-This is another randomly generated weapon at high quality level
+This is another randomly generated weapon at high quality level and a "baked" one
+
+***
+
 <img src="https://github.com/Dspazio/Armoury/blob/main/Shader_Complexity.jpg" width=500 height=240>
-As you can see, some areas start to look in the GPU hungry area. 
-If you "bake" the weapon (convert in static actor, then simplify the materials) , you get this:
 <img src="https://github.com/Dspazio/Armoury/blob/main/Shader_Complexity_2.jpg" width=500 height=240>
-This model should be used as static assets, decoratives or simply the weapon holded by other characters.
+
+***
+
+In the first picture you can see some areas that start to look GPU hungry. 
+If you "bake" the weapon (convert in static actor, then simplify the materials) , shader complexity is drastically reduced
+This baked model should be used as static assets, decoratives or simply the weapon holded by other characters.
 
 There's a lot of strategies (like disabling layers, reduce MIP levels) that you can implement for relax shader complexity and memory footprint and maintain an outstanding visual quality. We will discuss this further in the MLS section. Suffice to say that you can adapt the quality level to your performance requirements without much hassle, but keep in mind that Armoury put visuals FIRST, and you'll need some GPU punch to work efficiently. Also you can expect that the updates can bring performance tweaks.
 
