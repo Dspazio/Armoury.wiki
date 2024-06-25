@@ -23,13 +23,21 @@ This is another randomly generated weapon at high quality level and a "baked" on
 
 In the first picture you can see some areas that start to look GPU hungry. 
 If you "bake" the weapon (convert in static actor, then simplify the materials) , shader complexity is drastically reduced
-This baked model should be used as static assets, decoratives or simply the weapon holded by other characters.
+This baked model should be used as static assets, environment props or simply the weapon holded by other characters.
 
-There's a lot of strategies (like disabling layers, reduce MIP levels) that you can implement for relax shader complexity and memory footprint and maintain an outstanding visual quality. We will discuss this further in the MLS section. Suffice to say that you can adapt the quality level to your performance requirements without much hassle, but keep in mind that Armoury put visuals FIRST, and you'll need some GPU punch to work efficiently. Also you can expect that the updates can bring performance tweaks.
+There are a lot of strategies (like disabling layers, reduce MIP levels) that you can implement for relax shader complexity and memory footprint and maintain an outstanding visual quality. We will discuss this further in the MLS section. Suffice to say that you can adapt the quality level to your performance requirements without much hassle, but keep in mind that Armoury put visuals FIRST, and you'll need some GPU punch to work efficiently. Also you can expect that the updates can bring performance tweaks.
 
-I've not mentioned polycount yet. But dont worry about it. A fully equipped weapon should be in the 20k tris ballpark.
+I've not mentioned polycount yet. But dont worry about it. A fully equipped weapon rakes in around 20k tris.
 
 In summary: **the minimun GPU that you should have to enjoy Armoury is any Nvidia or AMD GPU with 6 GBs of ram or more (like rtx 3060 or similar).** 
-It will work on other cards but the performance will be lower and honestly I cann't foresee any game developer using lower specs to craft a sci-fi themed project in unreal engine 5.3 aiming at AA/AAA visual quality.
+It will work on weaker cards but the performance will be lower and honestly I cann't picture any game developer using lower specs to craft a sci-fi themed project in unreal engine 5.3 aiming at AA/AAA visual quality.
+
+Althought basics, you'll need some blueprint skills to craft your own weapons manually. At least you should be familiarised with sockets, skeletal meshes and other terms before proceed!
+
+Useful Links:
+
+[Material Layering Systems in Unreal; What are they? And why you should use them? | #SDC23](https://youtu.be/SAr7oPKsgLE?si=pBsO5fTgZCXvSwKa)
+
+
 
 
