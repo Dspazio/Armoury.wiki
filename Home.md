@@ -1,0 +1,17 @@
+Welcome to the Armoury!
+
+Armoury is a Sci-fi themed modular weapons set for Unreal Engine 5.3+. Includes a weapon inspector and a bunch of carefully taylored meshes that can be mix and matched to get an unlimited supply of different weapons and skins. Using the powerful material layer system, you can customize and create new skins for these meshes. With a strong modular design, with each new update, you'll get new meshes and materials to work with, based on classic weapon categories like handguns, SMGs, RPGs, or accesories like sights, foldstocks, magazines, etc..
+
+Key points:
+
+* Modular design: Combining different parts and materials, you can create hundreds of variations.
+* Includes inspector for test drive random weapons.
+* Thanks to the material layer system, every weapon created holds a stunning detail even on dramatic closeups.
+* All parts are rigged and includes a procedural control rig for create animations if needed.
+* Material and mesh libraries grow with each update
+* Updates are free, forever!
+
+
+
+
+
