@@ -1,4 +1,4 @@
-One of the best features in Armoury relies in its simplicity. One could say that its a _"pack of meshes and materials that conforms a sci-fi weapon"_ and would be esentially well headed. But if you're willing to scratch in its surface, you'll find some creative ways to customize your experience. 
+One of the best features in Armoury relies in its simplicity. One could say that its a _"pack of meshes and materials that conforms a random sci-fi weapon"_ and would be esentially well headed. But if you're willing to scratch in its surface, you'll find some creative ways to customize your experience. 
 
 Being a beginer shouldn't be a problem to take advantage of Armoury, but first, lets discuss some technical requirements to set a solid ground and help you understand what Armoury is and what not.
 
