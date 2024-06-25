@@ -1,5 +1,5 @@
 * Home
-* Technical Overview
+* [Technical Overview](https://github.com/Dspazio/Armoury/wiki/Technical-Overview)
 * Weapon Inspector
 * Weapon meshes
 * Material layer system
