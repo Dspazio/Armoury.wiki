@@ -3,3 +3,15 @@ The included Weapon Inspector is a convenient way to showcase plausible combinat
 Executing the simulation in editor should bring you this straightforward UI:
 
 <img src="https://github.com/Dspazio/Armoury/assets/33399699/9b182664-de20-44f7-b405-a22367190ccd">
+
+
+Using the mouse you can move and rotate the weapon, and using the controls you can set the engine scalability level or create a new randomized combo.
+
+Here's the full control list:
+
+* Left Mouse Button: Weapon rotation.
+* Right Mouse Button: When pressed, you can move up and down to adjust focus distance.
+* Middle Mouse Button: When pressed, you can displace the weapon.
+* Low, Mid, High: Set engine scalability level.
+* Reset position: Useful when you want to bake a precise combo. Reset transforms to let you bake without any added transform. See "Bake Workflow"
+* Randomize: Create a new weapon combo.
