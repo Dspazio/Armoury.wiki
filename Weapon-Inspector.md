@@ -2,4 +2,4 @@ The included Weapon Inspector is a convenient way to showcase plausible combinat
 
 Executing the simulation in editor should bring you this straightforward UI:
 
-<img src="https://github.com/Dspazio/Armoury/assets/33399699/9b182664-de20-44f7-b405-a22367190ccd" width=1920 height=1080>
+<img src="https://github.com/Dspazio/Armoury/assets/33399699/9b182664-de20-44f7-b405-a22367190ccd" width=1080 height=1920>
