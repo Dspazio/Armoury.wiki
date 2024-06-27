@@ -1,4 +1,4 @@
-The main component of Armoury are the pieces. Each piece is a skeletal mesh that includes a skeleton and a physical asset. Each button and subpart is rigged, meaning that you can animate each piece like the trigger, sight buttons, latches, folding stock, etc..
+The main component of Armoury are the weapon parts. Each part is a skeletal mesh that includes a skeleton and a physical asset. Each button and subpart is rigged, meaning that you can animate each piece like the trigger, sight buttons, latches, folding stock, etc..
 The root bone is the origin of the mesh and serves as hook poin, and should be the grabbing point in the grip meshes.
 
 Lets see an example:
