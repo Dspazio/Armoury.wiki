@@ -1,0 +1,15 @@
+The main component of Armoury are the pieces. Each piece is a skeletal mesh that includes a skeleton and a physical asset. Each button and subpart is rigged, meaning that you can animate each piece like the trigger, sight buttons, latches, folding stock, etc..
+The root bone is the origin of the mesh and serves as hook poin, and should be the grabbing point in the grip meshes.
+
+Lets see an example:
+
+![Sight_01](https://github.com/Dspazio/Armoury/assets/33399699/2c220103-086b-488e-9a3f-cb7227582563)
+
+***
+
+
+SK_Sight_01 has 7 bones:
+
+* root bone as the connection point with a picatinny rail
+* latch bone to control the latch in case you want to animate it
+* 6 additional bones rigged to each button.
