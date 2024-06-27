@@ -2,7 +2,7 @@
 * [Technical Overview](https://github.com/Dspazio/Armoury/wiki/Technical-Overview)
 * [Weapon Inspector](https://github.com/Dspazio/Armoury/wiki/Weapon-Inspector)
 * [Weapon Parts and basic workflow](https://github.com/Dspazio/Armoury/wiki/Weapon-Parts-and-basic-workflow)
-* Material layer system
+* [Material Layer System](https://github.com/Dspazio/Armoury/wiki/Material-Layer-System)
 * Bake to static mesh workflow
 * Handgun assets list
 * FAQ
