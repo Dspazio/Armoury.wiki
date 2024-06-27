@@ -2,6 +2,20 @@ One of the best features in Armoury relies in its simplicity. One could say that
 
 Being a beginer shouldn't be a problem to take advantage of Armoury, but first, lets discuss some technical requirements to set a solid ground and help you understand what Armoury is and what not.
 
+What Armoury is:
+
+* A high quality resource to craft multiple sci-fi themed weapons
+* With each update, new parts, weapon categories and materials will be added, expanding the potential combinations due to its modular nature
+* Updates will be included for free, forever
+
+What Armoury is not:
+
+* Weapon inner parts aren't modeled. If you're looking for extreme realism like Escape from Tarkov or similar, this is not your product.
+* It doesn't include real life stuff or brands.
+* It is not designed for stylized or other visual styles a part of realism.
+* It is debloated of elements like sounds and VFXs, particles or other systems. There are excellents packs that contains those elements and they make a great job. This also helps me keep the price affordable for the vast majority of developers and hobbists.
+
+
 Since the project relies (in part) on UE material layer system (MLS), you can expect that the management of these materials included are slightly more complex than a simple PBR shader. Of course you can just use the provided materials without going deeper, but you'll find that investing some time knowing how the system works will be rewarding in the long run.
 
 Also, using MLS can add some overhead in the shader complexity. Look at these images
