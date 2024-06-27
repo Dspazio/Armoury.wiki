@@ -13,3 +13,9 @@ SK_Sight_01 has 7 bones:
 * root bone as the connection point with a picatinny rail
 * latch bone to control the latch in case you want to animate it
 * 6 additional bones rigged to each button.
+
+Suppressor only has a single root bone that should be the connection point.
+To summarize, each part contains its own skeleton rigged to moving parts.
+
+Now that we have an overview about the parts, we can proceed to the basic workflow consisting on creating your own weapon. Lets consider this flowchart that describes the hierarchy of how the parts should be connected. 
+
