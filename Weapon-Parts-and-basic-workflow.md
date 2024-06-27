@@ -35,5 +35,6 @@ This is how the BP should looks like:
 
 Please note that these are "soft" rules, so nothing prevents you to socket anything with any other part if you like. The easy way to craft your weapon is just to create a blueprint that contains simply the skeletal meshes, socketed to the bones with "_socket" suffix and following the chart. During the updates, more charts will be added to let you know how these parts should work.
 
+So, now that you have your weapon, lets go to the Material Layer System to give it a unique look!
 
 
