@@ -34,4 +34,5 @@ Misc Assets:
 
 * Data table containing all plasuible combos of meshes and materials
 * Material parameter collection that is extensively used by materials for keep an homogeneous look
+* Procedural control rig to add animations via sequencer easily to parts like ejection ports or triggers.
 
