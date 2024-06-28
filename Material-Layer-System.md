@@ -1,4 +1,4 @@
-The Material Layer System (MLS for now) in Armoury is the second most important feature. Used wisely it can deliver awesome quality level, maintaining a high degree of modularity:
+The Material Layer System in Armoury is the second most important feature. Used wisely it can deliver awesome quality level, maintaining a high degree of modularity:
 ![MLS01](https://github.com/Dspazio/Armoury/assets/33399699/f4ede806-3dc4-4928-b282-17c600bd0cc7)
 ![MLS02](https://github.com/Dspazio/Armoury/assets/33399699/3f13b98a-bb12-4603-84de-8d074d1c11d2)
 
@@ -24,6 +24,16 @@ TIP: Each layer adds a certain amount of shader complexity. Here you can see the
 ![GRIP_MAT_07](https://github.com/Dspazio/Armoury/assets/33399699/96767866-678a-4400-a893-b4df0d152d3b)
 
 Note that the red squares are the decal material slot (that also can be optimized setting up a "masked" mode instead of translucent)
+
+Each skeletal mesh can contains one or more material slots, and just the main one is actually using MLS, but this doesn't mean that you need MLS for that slot. I've included a family of subsurfaced materials to simulate 3d printed parts, and you can put it on the main slot, or just do your own material! use the unique textures and you're good to go!
+
+![GRIP_MAT_08](https://github.com/Dspazio/Armoury/assets/33399699/f75e8c83-4638-4579-a32e-8cb241635f42)
+
+There are other materials like the optics and reticles that uses some clever bump offset to simulate the depth effect:
+
+![Sight_04](https://github.com/Dspazio/Armoury/assets/33399699/19ee4237-f698-4042-a74b-1ec9718d24b1)
+
+
 
 Summarizing:
 
