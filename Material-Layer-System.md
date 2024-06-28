@@ -34,7 +34,8 @@ Summarizing:
 
 Resources:
 
-
+[Material Layering Systems in Unreal; What are they? And why you should use them? | #SDC23](https://youtu.be/SAr7oPKsgLE?si=pBsO5fTgZCXvSwKa)
+[Using Material Layers in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-material-layers-in-unreal-engine)
 
 
 
