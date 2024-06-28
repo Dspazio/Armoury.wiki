@@ -5,5 +5,5 @@
 * [Material Layer System](https://github.com/Dspazio/Armoury/wiki/Material-Layer-System)
 * Bake to static mesh workflow
 * [Handgun assets list](https://github.com/Dspazio/Armoury/wiki/Handgun-Assets-List)
-* FAQ
+* [F.A.Q.](https://github.com/Dspazio/Armoury/wiki/FAQ)
 * [Roadmap](https://github.com/Dspazio/Armoury/wiki/ROADMAP)
