@@ -1,24 +1,23 @@
-* What is Armoury?
+*** What is Armoury?**
 
-A modular set of assets that combined can make a sci-fi themed weapon, focused on deliver high quality visuals.
+A collection of modular assets that, when combined, can create a sci-fi themed weapon with an accent on high-quality visuals.
 
-* What are the requirements of Armoury?
+*** What are the requirements of Armoury?**
 
-Unreal engine 5.3+ and a dedicated GPU. Anything from 2017 onwards should work if it works in UE5.3 although you maybe should keep your engine scalability settings to MID or LOW.
-You also need some understandment of basic aspects of the engine, so if you're a newcomer, take your time to familiarise with basic blueprint operations, materials and skeletal meshes management.
+For Unreal Engine 5.3+, a dedicated GPU is required. Any model with 6GB VRam should suffice, provided it's compatible with UE5.3, though it's advisable to set your engine scalability settings to MID or LOW if you have less than 6GB Vram. Additionally, a basic understanding of the engine's core aspects is necessary. If you're new, dedicate time to familiarize yourself with the fundamental blueprint operations, material handling, and skeletal mesh management.
 
-* Does Armoury contains sounds or VFX, Animations, etc..?
+*** Does Armoury contains sounds or VFX, Animations, etc..?**
 
-Armoury doesn't contain any of that. Meshes are rigged to each button, knob, eject port, trigger, etc.. but there are no dedicated animations. I think that there are excellent resources already that can be used for VFXs or Sounds.
+The armory lacks those features. Meshes are rigged to individual buttons, knobs, eject ports, triggers, and so on, but dedicated animations are absent. However, I believe there are already outstanding resources available for VFXs, Sounds or Hand animations.
 
-* Are Armoury updates free for ever?
+*** Are Armoury updates free for ever?**
 
-Yes, but you get that feature purchasing the **Full version**. Whenever an update is released, it will be included in the Full version. Other curstomers can just need a certain package, like Handguns or SMGs, but these products will not include updates (a part of bugfixes). 
+Yes, that feature is available with the purchase of the **Full version**. Any updates are included in the Full version. Other customers may only require a specific package, such as Handguns or SMGs, which will not include updates, except for bug fixes.
 
-* Can I add my own materials or meshes?
+*** Can I add my own materials or meshes?**
 
 Of course, but adding these meshes and materials would require some knowledge about importing and such, and to certain extent, use my Data table structure if you want to add it to the weapon inspector.
 
-* How can I support Armoury development?
+*** How can I support Armoury development?**
 
-For now, the only way is purchasing it. I've set up an introductory price that, speaking freely, I bet you to find a better quality/price ratio in the whole marketplace about sci-fi weapons. I'm planning to set up a patreon where members can influence the development of new weapon parts and materials, to let me aling better with the community needs.
+Currently, the sole method of acquisition is through purchase. I have established an introductory price which, frankly speaking, I challenge you to compare against the quality/price ratio of any other sci-fi weapon in the marketplace. I intend to create a Patreon where members can guide the development of new weapon parts and materials, allowing me to align more closely with the community's needs.
