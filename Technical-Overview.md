@@ -46,7 +46,11 @@ I've not mentioned polycount yet. But dont worry about it. A fully equipped weap
 In summary: **the minimun GPU that you should have to enjoy Armoury is any Nvidia or AMD GPU with 6 GBs of ram or more (like rtx 3060 or similar).** 
 It will work on weaker cards but the performance will be lower and honestly I cann't picture any game developer using lower specs to craft a sci-fi themed project in unreal engine 5.3 aiming at AA/AAA visual quality.
 
-Althought basics, you'll need some blueprint skills to craft your own weapons manually. At least you should be familiarised with sockets, skeletal meshes and other terms before proceed!
+Also, there are some aspects of the engine that you should be familiarised with like
+
+* Basic material understandment
+* Blueprints at a basic level
+* Sockets management
 
 Resources:
 
