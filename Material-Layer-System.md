@@ -25,6 +25,19 @@ TIP: Each layer adds a certain amount of shader complexity. Here you can see the
 
 Note that the red squares are the decal material slot (that also can be optimized setting up a "masked" mode instead of translucent)
 
+Summarizing:
+
+* MLS is a powefull system to give each weapon part an unique outlook
+* its a modular system. The layers can be swapped as they don't contain any unique textures
+* There are two unique textures per material: the base material that holds the unique normal texture and the base layer that holds the unique mask layer. Each unique texture has the name of the correlated mesh.
+* Disabling layers has impact in performance, so use each layer wisely.
+
+Resources:
+
+
+
+
+
 
 
 
