@@ -29,3 +29,14 @@ Then press "MERGE ACTOR", select a folder and write a name.
 
 ![image](https://github.com/Dspazio/Armoury/assets/33399699/9482b13f-409a-4f38-a784-ab18a25ff2d6)
 
+NOTE: If you are still getting different colors than the prensents in Material Collection Parameter asset, then you'll need to recompile all shaders first via console command: `RecompileShaders all`
+
+6. Now, open that mesh again because we need a final tweak! Copy the texture in OpacityTexture global parameter section to OpacityMaskTexture. You'll get the decals working.
+
+![image](https://github.com/Dspazio/Armoury/assets/33399699/051e51c9-4f42-406a-8147-d7aa53e4d994)
+
+7. You should get a super-optimized static mesh. Enjoy!
+
+![image](https://github.com/Dspazio/Armoury/assets/33399699/bd5ba486-1cc8-479a-bea7-7fcec0fb5fd0)
+
+Note: If you start from a manual work (building your own blueprint, be sure to reset any transform before bake in static mesh. Then you can proceed from step 4
