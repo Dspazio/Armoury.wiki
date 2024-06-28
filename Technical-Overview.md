@@ -48,9 +48,10 @@ It will work on weaker cards but the performance will be lower and honestly I ca
 
 Althought basics, you'll need some blueprint skills to craft your own weapons manually. At least you should be familiarised with sockets, skeletal meshes and other terms before proceed!
 
-Useful Links:
+Resources:
 
 [Material Layering Systems in Unreal; What are they? And why you should use them? | #SDC23](https://youtu.be/SAr7oPKsgLE?si=pBsO5fTgZCXvSwKa)
+[Using Material Layers in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-material-layers-in-unreal-engine)
 
 
 
