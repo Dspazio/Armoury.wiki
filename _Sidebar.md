@@ -6,4 +6,4 @@
 * Bake to static mesh workflow
 * [Handgun assets list](https://github.com/Dspazio/Armoury/wiki/Handgun-Assets-List)
 * FAQ
-* ROADMAP
+* [Roadmap](https://github.com/Dspazio/Armoury/wiki/ROADMAP)
