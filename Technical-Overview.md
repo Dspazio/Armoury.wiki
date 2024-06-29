@@ -6,7 +6,7 @@ What Armoury is:
 
 * A resource to craft multiple sci-fi themed weapons with focus on AA - AAA quality (Like the ones you find on The Finals, Starfield, Star citizen..)
 * With each update, new parts, weapon categories and materials will be added, expanding the potential combinations due to its modular nature
-* Updates will be included for free, forever
+* Updates will be included for free, forever! (in Full version)
 
 What Armoury is not:
 
