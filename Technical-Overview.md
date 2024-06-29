@@ -43,8 +43,8 @@ There are a lot of strategies (like disabling layers, reduce MIP levels) that yo
 
 I've not mentioned polycount yet. But dont worry about it. A fully equipped weapon rakes in around 20k tris.
 
-In summary: **the minimun GPU that you should have to enjoy Armoury is any Nvidia or AMD GPU with 6 GBs of ram or more (like rtx 3060 or similar).** 
-It will work on weaker cards but the performance will be lower and honestly I cann't picture any game developer using lower specs to craft a sci-fi themed project in unreal engine 5.3 aiming at AA/AAA visual quality.
+In summary: **the recommended GPU that you should have to enjoy Armoury is any Nvidia or AMD GPU with 6 GBs of ram or more (like rtx 3060 or similar).** 
+It will work on weaker cards. However, this is a reasonable expectation considering you are using Unreal Engine 5.3 for a project targeting AA/AAA visual quality.
 
 Also, there are some aspects of the engine that you should be familiarised with like
 
