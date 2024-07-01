@@ -6,8 +6,6 @@ Armoury is a Sci-fi themed modular weapons set for Unreal Engine 5.3+. Includes 
 <img src="https://github.com/Dspazio/Armoury/raw/main/Home01.jpg" width="500">
 
 
-https://github.com/Dspazio/Armoury/assets/33399699/0a4a5162-ff5b-4e47-9766-5654f0b70c5f
-
 https://github.com/Dspazio/Armoury/assets/33399699/8f5eaa6e-8717-4d73-bb4e-b6eb894ebee4
 
 
