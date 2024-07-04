@@ -4,11 +4,11 @@ A collection of modular assets that, when combined, can create a sci-fi themed w
 
 * What are the requirements of Armoury?
 
-For Unreal Engine 5.3+, a dedicated GPU is required. Any model with 6GB VRam should suffice, provided it's compatible with UE5.3, though it's advisable to set your engine scalability settings to MID or LOW if you have less than 6GB Vram. Additionally, a basic understanding of the engine's core aspects is necessary. If you're new, dedicate time to familiarize yourself with the fundamental blueprint operations, material handling, and skeletal mesh management.
+For Unreal Engine 5.3+, a dedicated GPU is required. Any model with 6GB VRam should suffice, provided it's compatible with UE5.3, though it's advisable to set your engine scalability settings to MID or LOW if you have less than 6GB Vram. [Or just try the demo and judge by yourself!](https://drive.google.com/file/d/1T6mc3hjzzpgwFBwXMQkc4JQNdJbG8Xhy/view?usp=sharing)  Additionally, a basic understanding of the engine's core aspects is necessary. If you're new, dedicate time to familiarize yourself with the fundamental blueprint operations, material handling, and skeletal mesh management.
 
 * Does Armoury contains sounds or VFX, Animations, etc..?
 
-The armory lacks those features. Meshes are rigged to individual buttons, knobs, eject ports, triggers, and so on, but dedicated animations are absent. However, I believe there are already outstanding resources available for VFXs, Sounds or Hand animations.
+The armory lacks those features. Meshes are rigged to individual buttons, knobs, eject ports, triggers, and so on, but dedicated animations are absent. However, I believe there are already outstanding resources available for VFXs, Sounds or Hand animations in the marketplace.
 
 * Are Armoury updates free for ever?**
 
