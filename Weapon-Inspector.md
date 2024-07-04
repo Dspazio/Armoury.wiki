@@ -13,6 +13,6 @@ Here's the full control list:
 * Right Mouse Button: When pressed, you can move up and down to adjust focus distance.
 * Middle Mouse Button: When pressed, you can displace the weapon.
 * Low, Mid, High: Set engine scalability level.
-* Reset position: Useful when you want to bake the current combo. Reset transforms to let you bake without any added transform. See "Bake Workflow"
+* Reset position: Useful when you want to bake the current combo. Reset transforms to let you bake without any added transform. See ["Bake to Static Mesh Workflow"](https://github.com/Dspazio/Armoury/wiki/Bake-to-Static-Mesh-Workflow)
 * Randomize: Create a new weapon combo.
 * Escape key: Quit simulation.
