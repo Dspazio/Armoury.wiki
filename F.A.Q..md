@@ -20,4 +20,4 @@ Of course, but adding these meshes and materials would require some knowledge ab
 
 * How can I support Armoury development?
 
-Currently, the sole method of acquisition is through purchase. I have established an introductory price which, frankly speaking, I challenge you to compare against the quality/price ratio of any other sci-fi weapon in the marketplace. I intend to create a Patreon where members can guide the development of new weapon parts and materials, allowing me to align more closely with the community's needs.
+Currently, the sole method of acquisition is through purchase. I have established an introductory price which, frankly speaking, I challenge you to compare against the quality/price ratio of any other sci-fi weapon in the marketplace. I'm also evaluating some sort of additional support, but for nowm, follow my [X account](https://x.com/Dspazio_3D) for stay tuned on these matters.
