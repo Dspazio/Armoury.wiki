@@ -28,9 +28,9 @@ Key points:
 <img src="https://raw.githubusercontent.com/Dspazio/Armoury/main/Home02.jpg" width="500">
 
 Additional resources:
-[Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/en-US/profile/Dspazio)
-[Artstation](https://www.artstation.com/dspazio)
-[X](https://x.com/Dspazio_3D)
+* [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/en-US/profile/Dspazio)
+* [Artstation](https://www.artstation.com/dspazio)
+* [X](https://x.com/Dspazio_3D)
 
 
 
