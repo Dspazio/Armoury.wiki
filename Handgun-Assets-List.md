@@ -30,6 +30,7 @@ Materials:
 
 * 11 Master materials
 * 43 instances distributed by folders per mesh
+* 10 instances for misc materials (reticles, optics..)
 
 Animations:
 
@@ -38,6 +39,9 @@ Animations:
 
 Misc Assets:
 
+* 2 maps
+* 3 prefab guns in showcase map
+* 1 weapon inspection system in test map
 * Data table containing all plasuible combos of meshes and materials
 * Material parameter collection that is extensively used by materials for keep an homogeneous look
 * Procedural control rig to add animations via sequencer easily to parts like ejection ports or triggers.
