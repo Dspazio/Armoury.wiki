@@ -13,6 +13,9 @@ See it for yourself:
 
 https://github.com/Dspazio/Armoury/assets/33399699/8f5eaa6e-8717-4d73-bb4e-b6eb894ebee4
 
+https://github.com/user-attachments/assets/4f7ca067-4738-49ef-8b7d-502c07a14ea7
+
+
 
 
 
