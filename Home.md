@@ -18,11 +18,12 @@ https://github.com/Dspazio/Armoury/assets/33399699/8f5eaa6e-8717-4d73-bb4e-b6eb8
 
 Key points:
 
-* Modular design: Combining different parts and materials, you can create hundreds of variations.
+* Modular design: Combining different parts and materials, you can create thousands of variations.
 * Includes inspector for test drive random weapons.
 * Thanks to the material layer system, every weapon created holds a stunning detail even on dramatic closeups.
 * All parts are rigged and includes a procedural control rig for create animations if needed.
-* Material and mesh libraries grow with each update
+* Includes an FPS animation set and custom animations for some pieces totaling 23 animations.
+* Materials, mesh libraries and animations grow with each update
 * Updates are free, forever!
 
 <img src="https://raw.githubusercontent.com/Dspazio/Armoury/main/Home02.jpg" width="500">
