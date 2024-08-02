@@ -8,7 +8,7 @@ For Unreal Engine 5.3+, a dedicated GPU is required. Any model with 6GB VRam sho
 
 * Does Armoury contains sounds, VFX, Particle systems, etc..?
 
-Armory lacks those features for cost saving puposes, However, I believe there are already outstanding resources available for VFXs, Sounds or particle systems in the marketplace.
+Armoury lacks those features for cost saving puposes, However, I believe there are already outstanding resources available for VFXs, Sounds or particle systems in the marketplace.
 
 * Are Armoury updates free for ever?
 
