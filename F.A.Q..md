@@ -4,11 +4,11 @@ A collection of modular assets that, when combined, can create a sci-fi themed w
 
 * What are the requirements of Armoury?
 
-For Unreal Engine 5.3+, a dedicated GPU is required. Any model with 6GB VRam should suffice, provided it's compatible with UE5.3, though it's advisable to set your engine scalability settings to MID or LOW if you have less than 6GB Vram. [Or just try the demo and judge by yourself!](https://drive.google.com/file/d/1T6mc3hjzzpgwFBwXMQkc4JQNdJbG8Xhy/view?usp=sharing)  Additionally, a basic understanding of the engine's core aspects is necessary. If you're new, dedicate time to familiarize yourself with the fundamental blueprint operations, material handling, and skeletal mesh management.
+For Unreal Engine 5.3+, a dedicated GPU is required. Any model with 6GB VRam should suffice, provided it's compatible with UE5.3, though it's advisable to set your engine scalability settings to MID or LOW if you have less than 6GB Vram. [Or just try the demo and judge by yourself!](https://drive.google.com/file/d/1T6mc3hjzzpgwFBwXMQkc4JQNdJbG8Xhy/view?usp=sharing)  Additionally, a basic understanding of the engine's core aspects is necessary. If you're a newcomer, dedicate time to familiarize yourself with the fundamentals of blueprints, material handling, and skeletal mesh management.
 
-* Does Armoury contains sounds or VFX, Animations, etc..?
+* Does Armoury contains sounds, VFX, Particle systems, etc..?
 
-The armory lacks those features. Meshes are rigged to individual buttons, knobs, eject ports, triggers, and so on, but dedicated animations are absent. However, I believe there are already outstanding resources available for VFXs, Sounds or Hand animations in the marketplace.
+The Armory lacks those features for cost saving puposes, However, I believe there are already outstanding resources available for VFXs, Sounds or particle systems in the marketplace.
 
 * Are Armoury updates free for ever?
 
@@ -16,8 +16,8 @@ Yes, that feature is available with the purchase of the **Full version**. Any up
 
 * Can I add my own materials or meshes?
 
-Of course, but adding these meshes and materials would require some knowledge about importing and such, and to certain extent, use my Data table structure if you want to add it to the weapon inspector.
+Of course, but adding these meshes and materials would require some knowledge about importing textures and such, and to certain extent, edit the Data table structure if you want to add it to the weapon inspector.
 
 * How can I support Armoury development?
 
-Currently, the sole method of acquisition is through purchase. I have established an introductory price which, frankly speaking, I challenge you to compare against the quality/price ratio of any other sci-fi weapon in the marketplace. I'm also evaluating some sort of additional support, but for nowm, follow my [X account](https://x.com/Dspazio_3D) for stay tuned on these matters.
+Currently, the sole method of acquisition is through purchase. I have established an introductory price which, frankly speaking, I challenge you to compare against the quality/price ratio of any other sci-fi weapon in the marketplace. I'm also evaluating some sort of additional support, but for now, follow my [X account](https://x.com/Dspazio_3D) for stay tuned on these matters.
