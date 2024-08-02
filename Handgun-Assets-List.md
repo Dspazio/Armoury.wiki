@@ -23,12 +23,18 @@ Meshes:
 * Flashlight
 * Front_Grip
 * Cannister
-* Bullets
+* Bullet
+* Bullet Case
 
 Materials:
 
 * 11 Master materials
 * 43 instances distributed by folders per mesh
+
+Animations:
+
+* 14 FPS Hand animations
+* 9 Custom animations for specific parts like barrels with eject ports
 
 Misc Assets:
 
