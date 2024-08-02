@@ -4,16 +4,16 @@ Being a beginner should not hinder you from benefiting from Armoury. However, le
 
 What Armoury is:
 
-* A resource to craft multiple sci-fi themed weapons with focus on AA - AAA quality (Like the ones you find on The Finals, Starfield, Star citizen..)
-* With each update, new parts, weapon categories and materials will be added, expanding the potential combinations due to its modular nature
+* A resource to craft multiple sci-fi themed weapons with focus on AA - AAA quality (Like the ones you find on The Finals, Starfield, Star citizen..) inspired by great weapon artists like Alex Senechals
+* With each update, new parts, weapon categories, animations and materials will be added, expanding the potential combinations due to its modular nature
 * Updates will be included for free, forever! (in Full version)
 
 What Armoury is not:
 
 * Weapon inner parts aren't modeled. If you're looking for extreme realism like Escape from Tarkov or similar, this is not your product.
-* It doesn't include real life stuff or brands.
+* It doesn't include real life, existing stuff or brands.
 * It is not designed for stylized or pixel art styles.
-* It is debloated of elements like sounds, hand animations and VFXs, particles or other systems. There are excellents packs that contains those elements and they make a great job. This also helps me keep the price affordable for the vast majority of developers and hobbists.
+* It is debloated of elements like sounds and VFXs, particles or other systems. There are excellents packs that contains those elements and they make a great job. This also helps me keep the price affordable for the vast majority of developers and hobbists.
 
 
 Since the project relies (in part) on UE material layer system (MLS), you can expect that the management of these materials included are slightly more complex than a simple PBR shader. Of course you can just use the provided materials without going deeper, but you'll find that investing some time knowing how the system works will be rewarding in the long run.
@@ -51,6 +51,8 @@ Also, there are some aspects of the engine that you should be familiarised with 
 * Basic material understandment
 * Blueprints at a basic level
 * Sockets management
+
+Hand animations utilize the default FPS arm skeleton included in the UE5 FPS template, while parts animations employ individual skeletons for each piece.
 
 Resources:
 
