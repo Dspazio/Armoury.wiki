@@ -8,8 +8,6 @@ See it for yourself:
 
 [Check out the promo video!](https://www.youtube.com/watch?v=aQpKhCfiQ84)
 
-<img src="https://github.com/Dspazio/Armoury/raw/main/Home01.jpg" width="500">
-
 
 https://github.com/Dspazio/Armoury/assets/33399699/8f5eaa6e-8717-4d73-bb4e-b6eb894ebee4
 
