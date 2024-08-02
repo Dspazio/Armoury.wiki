@@ -4,7 +4,7 @@ Being a beginner should not hinder you from benefiting from Armoury. However, le
 
 What Armoury is:
 
-* A resource to craft multiple sci-fi themed weapons with focus on AA - AAA quality (Like the ones you find on The Finals, Starfield, Star citizen..) inspired by great weapon artists like Alex Senechals
+* A resource to craft multiple sci-fi themed weapons with focus on AA - AAA quality (Like the ones you find on The Finals, Starfield, Star citizen..) inspired by great weapon artists like Alex Senechal
 * With each update, new parts, weapon categories, animations and materials will be added, expanding the potential combinations due to its modular nature
 * Updates will be included for free, forever! (in Full version)
 
