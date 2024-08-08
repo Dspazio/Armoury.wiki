@@ -6,7 +6,7 @@ See it for yourself:
 [Check out the demo! - Windows](https://drive.google.com/file/d/1xZlaysiljqv6mnz1dSSHE_hX8E8g621n/view?usp=sharing)
 (Controls in [Weapon Inspector](https://github.com/Dspazio/Armoury/wiki/Weapon-Inspector) section)
 
-[Check out the promo video!](https://www.youtube.com/watch?v=aQpKhCfiQ84)
+[Check out the promo video!](https://youtu.be/e8-au4O4EuM)
 
 
 https://github.com/Dspazio/Armoury/assets/33399699/8f5eaa6e-8717-4d73-bb4e-b6eb894ebee4
