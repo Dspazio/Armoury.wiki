@@ -7,11 +7,10 @@ See it for yourself:
 (Controls in [Weapon Inspector](https://github.com/Dspazio/Armoury/wiki/Weapon-Inspector) section)
 
 [Check out the promo video!](https://youtu.be/e8-au4O4EuM)
+![1](https://github.com/user-attachments/assets/7c64722a-8e11-4c86-a53e-432c1ef765df)
+![19](https://github.com/user-attachments/assets/b4316ab4-7045-4393-b05f-ab749d9886e4)
 
 
-https://github.com/Dspazio/Armoury/assets/33399699/8f5eaa6e-8717-4d73-bb4e-b6eb894ebee4
-
-https://github.com/user-attachments/assets/4f7ca067-4738-49ef-8b7d-502c07a14ea7
 
 
 
@@ -23,7 +22,7 @@ Key points:
 * Includes inspector for test drive random weapons.
 * Thanks to the material layer system, every weapon created holds a stunning detail even on dramatic closeups.
 * All parts are rigged and includes a procedural control rig for create animations if needed.
-* Includes an FPS animation set and custom animations for some pieces totaling 23 animations.
+* Includes an FPS Handgun animation set and custom animations for some pieces totaling 23 animations.
 * Materials, mesh libraries and animations grow with each update
 * Updates are free, forever!
 
