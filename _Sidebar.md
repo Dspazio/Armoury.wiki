@@ -6,4 +6,4 @@
 * [Bake to Static Mesh workflow](https://github.com/Dspazio/Armoury/wiki/Bake-to-Static-Mesh-Workflow)
 * [Handgun assets list](https://github.com/Dspazio/Armoury/wiki/Handgun-Assets-List)
 * [F.A.Q.](https://github.com/Dspazio/Armoury/wiki/F.A.Q.)
-* [Roadmap](https://github.com/Dspazio/Armoury/wiki/ROADMAP)
+* [Changelog](https://github.com/Dspazio/Armoury/wiki/Changelog-&-Roadmap)
