@@ -41,10 +41,12 @@ This baked model should be used as static assets, environment props or simply th
 
 There are a lot of strategies (like disabling layers, reduce MIP levels) that you can implement for relax shader complexity and memory footprint and maintain an outstanding visual quality. We will discuss this further in the MLS section. Suffice to say that you can adapt the quality level to your performance requirements without much hassle, but keep in mind that Armoury put visuals FIRST, and you'll need some GPU punch to work efficiently. Also you can expect that the updates can bring performance tweaks.
 
-I've not mentioned polycount yet. But dont worry about it. A fully equipped weapon rakes in around 20k tris.
+On this subject, pairing Armoury with [Magic Merge](https://www.fab.com/listings/42c1549d-2c58-4c33-9027-1de00c184d9e) to reduce material slots is a powerful combo that let you improve even further the shader cost of the mesh.
+
+I've not mentioned polycount yet. But dont worry about it. A fully equipped weapon rakes in around 30k tris.
 
 In summary: **the recommended GPU that you should have to enjoy Armoury is any Nvidia or AMD GPU with 6 GBs of ram or more (like rtx 3060 or similar).** 
-It will work on weaker cards. However, this is a reasonable expectation considering you are using Unreal Engine 5.3 for a project targeting AA/AAA visual quality.
+It will work on weaker cards. However, this is a reasonable expectation considering you are using Unreal Engine 5.6 for a project targeting AA/AAA visual quality.
 
 Also, there are some aspects of the engine that you should be familiarised with like
 
