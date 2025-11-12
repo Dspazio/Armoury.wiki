@@ -1,17 +1,15 @@
 # Welcome to **Armoury**
 
-Armoury is a Sci-fi themed modular weapons set for Unreal Engine 5.3+. Includes a weapon inspector and a bunch of carefully taylored meshes that can be mix and matched to get an unlimited supply of different weapons and skins. Using the powerful material layer system, you can customize and create new skins for these meshes. With a strong modular design, with each new update, you'll get new meshes and materials to work with, based on weapon categories like handguns, SMGs, RPGs, or accesories like sights, foldstocks, magazines, etc..
+Armoury is a Sci-fi themed modular weapons set for Unreal Engine 5.6+. Includes a weapon crafting system and a bunch of carefully taylored meshes that can be mix and matched to get an unlimited supply of different weapons and skins. Using the powerful material layer system, you can customize and create new skins for these meshes. With a strong modular design, with each new update, you'll get new meshes and materials to work with, based on weapon categories like handguns, SMGs, Shotguns, or accesories like sights, foldstocks, magazines, etc..
 
 See it for yourself:
 [Check out the demo! - Windows](https://drive.google.com/file/d/1xZlaysiljqv6mnz1dSSHE_hX8E8g621n/view?usp=sharing)
 (Controls in [Weapon Inspector](https://github.com/Dspazio/Armoury/wiki/Weapon-Inspector) section)
 
-[Check out the promo video!](https://youtu.be/e8-au4O4EuM)
-![1](https://github.com/user-attachments/assets/7c64722a-8e11-4c86-a53e-432c1ef765df)
-![19](https://github.com/user-attachments/assets/b4316ab4-7045-4393-b05f-ab749d9886e4)
-
-
-
+[Check out the promo video!](https://youtu.be/Tr4Aqi415JU)
+![Untitled-29](https://github.com/user-attachments/assets/f85e88a1-1264-4ba8-95df-be2c8c1e6303)
+![Untitled-2](https://github.com/user-attachments/assets/4b945b82-bc25-4a88-b186-4d94f846a0ab)
+![Untitled-8](https://github.com/user-attachments/assets/4f7905dd-ae12-42ec-b71d-d5eb15e943e9)
 
 
 
