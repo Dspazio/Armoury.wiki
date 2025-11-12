@@ -1,15 +1,13 @@
-Update 01.25
+Update 11.25
 
-* Added new weapon category (SMGs) consisting of new meshes and materials
-* Revamped weapon inspection system
-* Improved main shader eficiency on SMG meshes
+* Added new weapon category (Shotguns) consisting of new meshes and materials
+* New Weapon Crafting system and bake to single SKMesh function
+* Improved main shader eficiency and material functions.
 
-Roadmap for Q2 25
+Roadmap for Q1 26
 
 * Bake skeletal mesh weapon and materials keeping the rig and reducing drawcalls.
-* Add Shotgun set with new meshes and materials
-* Improve handgun set shader eficiency to match new workflow
-
+* Add new set with new meshes and materials
 
 
 This list will be updated accordingly.
