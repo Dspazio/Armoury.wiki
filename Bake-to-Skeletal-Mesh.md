@@ -22,6 +22,8 @@ Note that I'm baking at 8k to get the best quality. You can later reduce the tex
 
 As you can see, you'll end with a simple PBR material and a single Skeletal mesh with the best shader complexity possible. Exporting these assets to another engine or DCC is trivial from there.
 
+NOTE: If you find that some colors change in the baked material, just "RECOMPILE SHADERS ALL" before try again.
+
 
 
 
