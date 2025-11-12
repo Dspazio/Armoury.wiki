@@ -4,6 +4,5 @@
 * [Weapon Parts and basic workflow](https://github.com/Dspazio/Armoury/wiki/Weapon-Parts-and-basic-workflow)
 * [Material Layer System](https://github.com/Dspazio/Armoury/wiki/Material-Layer-System)
 * [Bake to Static Mesh workflow (DEPRECATED)](https://github.com/Dspazio/Armoury/wiki/Bake-to-Static-Mesh-Workflow)
-* [Handgun assets list](https://github.com/Dspazio/Armoury/wiki/Handgun-Assets-List)
 * [F.A.Q.](https://github.com/Dspazio/Armoury/wiki/F.A.Q.)
 * [Changelog](https://github.com/Dspazio/Armoury/wiki/Changelog-&-Roadmap)
