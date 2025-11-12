@@ -1,3 +1,5 @@
+### NOTE: This workflow is deprecated. Getting a static mesh from a baked skeletal mesh is trivial, so this method only works on older Armoury versions
+
 This is the workflow for those who want to get a static, performant version of a weapon created via Weapon Inspector. Everything but the current Material Parameter Collection values will be kept, but I'm working on refine this workflow and add more functionality in the near future.
 
 Lets start getting something you like: The mighty MA 76:
