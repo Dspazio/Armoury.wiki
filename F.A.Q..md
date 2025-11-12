@@ -4,7 +4,7 @@ A collection of modular assets that, when combined, can create a sci-fi themed w
 
 * What are the requirements of Armoury?
 
-For Unreal Engine 5.3+, a dedicated GPU is required. Any model with 6GB VRam should suffice, provided it's compatible with UE5.3, though it's advisable to set your engine scalability settings to MID or LOW if you have less than 6GB Vram. [Or just try the demo and judge by yourself!](https://drive.google.com/file/d/1T6mc3hjzzpgwFBwXMQkc4JQNdJbG8Xhy/view?usp=sharing)  Additionally, a basic understanding of the engine's core aspects is necessary. If you're a newcomer, dedicate time to familiarize yourself with the fundamentals of blueprints, material handling, and skeletal mesh management.
+For Unreal Engine 5.6+, a dedicated GPU is required. Any model with 6GB VRam should suffice, provided it's compatible with UE5.6, though it's advisable to set your engine scalability settings to MID or LOW if you have less than 6GB Vram. [Or just try the demo and judge by yourself!](https://drive.google.com/file/d/1T6mc3hjzzpgwFBwXMQkc4JQNdJbG8Xhy/view?usp=sharing)  Additionally, a basic understanding of the engine's core aspects is necessary. If you're a newcomer, dedicate time to familiarize yourself with the fundamentals of blueprints, material handling, and skeletal mesh management.
 
 * Does Armoury contains sounds, VFX, Particle systems, etc..?
 
