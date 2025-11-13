@@ -13,7 +13,7 @@ This workflow is available from V3 update. It will create a single Skeletal mesh
 
 * IF you have purchased MAGIC MERGE plugin, you can reduce the material slot count and drawcalls just collapsing all materials that shares the same domain using the MERGE MESH SECTION - Bake Materials option:
 
-![alt](url)](https://github.com/user-attachments/assets/c991e4f3-968a-4d49-a384-c618695917e8)
+![alt](https://github.com/user-attachments/assets/c991e4f3-968a-4d49-a384-c618695917e8)
 
 In this example, I've got rid of those material slots because they're other than "opaque" (maked / translucents).
 Note that I'm baking at 8k to get the best quality. You can later reduce the texture size to something more manageable like 4k or 2k. This process is analog to subsamping when baking texture maps.
